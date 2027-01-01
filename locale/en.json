@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Obscura browser",
+    "description": "Connects the local Obscura 0.3.0 headless browser through its official MCP server. Adds navigation, snapshots, clicking, forms, waits, JS, links, screenshots, PDF saved to disk, tabs and cookies. Includes DSH adapters for PDF output, long links/evaluate calls and common press_key actions. Uses its own headless profile, not your logged-in Chrome. Auto-detects D:\\software\\obscura\\obscura.exe; private-network access is enabled by default for local development."
+  }
+}

@@ -1,0 +1,5 @@
+# Host plugin that mounts the bundled Obscura stdio adapter through DSH's mcpClientHost.
+- insert:
+    - id: obscura-mcp
+      name: '@local/dsh-obscura'
+      config: {}

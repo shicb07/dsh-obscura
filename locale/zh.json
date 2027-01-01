@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Obscura 无头浏览器",
+    "description": "通过 Obscura 0.3.0 官方 MCP 服务接入本地无头浏览器：导航、快照、点击、表单、等待、JS、链接、截图、PDF 落盘、标签页和 Cookie，并包含 DSH 适配层（PDF 输出、长超时 links/evaluate、常用 press_key 默认行为）。使用独立的无头引擎与配置，不访问你已登录的 Chrome。自动查找 D:\\software\\obscura\\obscura.exe；默认启用内网/回环访问以便本地开发。"
+  }
+}

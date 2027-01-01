@@ -1,0 +1,7 @@
+node_modules/
+artifacts/
+*.log
+*.tgz
+obscura-pdf/
+.DS_Store
+Thumbs.db

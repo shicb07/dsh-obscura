@@ -1,0 +1,51 @@
+{
+  "name": "@local/dsh-obscura",
+  "version": "0.2.0",
+  "description": "Connects the local Obscura headless browser to DeepSeek Harness as MCP tools, with a DSH compatibility layer.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "mcp-wrapper.mjs",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "docs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "obscura",
+    "mcp",
+    "browser",
+    "headless-browser",
+    "web-scraping"
+  ],
+  "license": "MIT",
+  "author": "shicb07",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shicb07/dsh-obscura.git"
+  },
+  "homepage": "https://github.com/shicb07/dsh-obscura#readme",
+  "bugs": {
+    "url": "https://github.com/shicb07/dsh-obscura/issues"
+  }
+}
